@@ -1,5 +1,5 @@
 import { type NodeProps } from '@xyflow/react';
-import { Bot, Loader2 } from 'lucide-react';
+import { Loader2, Type } from 'lucide-react';
 import { useState } from 'react';
 
 import { Button } from '@/components/ui/button';
@@ -35,8 +35,8 @@ export function TextOutputNode({
         id={id}
         selected={selected}
         isConnectable={isConnectable}
-        icon={<Bot className="h-5 w-5" />}
-        name={data.name || "Output"}
+        icon={<Type className="h-5 w-5" />}
+        name={data.name || "Text Output"}
         description={data.description}
         hasRightHandle={false}
       >
